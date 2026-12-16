@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Bu çalışmanın kodunu veya sonuçlarını kullanırsanız lütfen aşağıdaki şekilde atıf yapın."
+title: "Krizde temettü testi: Borsa İstanbul, 2014 ve 2018"
+authors:
+  - family-names: "Yüksel"
+    given-names: "Onur"
+repository-code: "https://github.com/onuryuksel17/bist-temettu-testi"
+license: MIT
