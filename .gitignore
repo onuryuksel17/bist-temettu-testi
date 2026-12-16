@@ -1,0 +1,13 @@
+# veri yeniden dagitilamaz
+data/
+work/
+# kisisel / guncel ciktilar
+elle_secim/
+sonuc/bugun_tarama.json
+sonuc/seriler.pkl
+sonuc/run_log.txt
+sonuc/index.html
+sonuc/eski_v1/
+__pycache__/
+*.pyc
+.venv/
