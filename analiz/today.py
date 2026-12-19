@@ -25,6 +25,8 @@ F = F[~((F.q == 20263) & F.k.isin(rows.k))]
 dat.fund = pd.concat([F, rows], ignore_index=True).sort_values(["k", "q"]).reset_index(drop=True)
 px = pd.DataFrame({"k": t.k, "ym": 202612, "raw": t.fiyat, "val_med": t.hac, "ndays": np.nan, "shares": t.sermaye, "me": t.pd})
 dat.px = pd.concat([dat.px[dat.px.ym != 202612], px], ignore_index=True)
+# Recent dividends not yet in the corporate-action file: supply your own verified CSV
+# (columns kod, date, gross TL per share), e.g. built from KAP notices. No data is shipped here.
 _extra = W / "son_temettuler.csv"
 nov = [(r.kod, r.date, float(r.gross)) for r in pd.read_csv(_extra).itertuples()] if _extra.exists() else []
 nd = pd.DataFrame([dict(date=pd.Timestamp(d), kod=k, r=0.0, b=0.0, dv=v * 100, gross=v, t=0.0, m=0.0, split=1.0, ym=int(d[:4] + d[5:7]),

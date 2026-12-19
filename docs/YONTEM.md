@@ -17,23 +17,9 @@ Bugünkü değer = Σ Dₜ·DF(t)        +   P_T·DF(T)
 - **Kriterler:** düşük F/K, düşük FD/FAVÖK, düşük net borç/FAVÖK, makul ÖK kârlılığı, büyüme, serbest nakit akışı.
 - **Temettüler:** Üç yöntem ayrı ayrı uygulanacak: (1) hisseye yeniden yatırım, (2) mevduat gibi garanti getiriye yatırım, (3) yatırım yapmadan, alındığı günkü değerin giriş gününe indirgenmesi.
 
-## Bugün 2018'e benziyor mu? (Aralık 2026)
+## Bugün 2018'e benziyor mu?
 
-`analiz/snapshot.py` ile hesaplandı; veri `analiz/snapshot_monthly.csv`.
-| | Ara 2026 (bugün) | Ara 2018 | Oca 2014 |
-|---|---|---|---|
-| USD bazlı XU100, 36 aylık zirveden düşüş | −%33 | −%46 | −%43 |
-| Zirveden bu yana geçen süre | 30 ay (Haz 2024) | 11 ay (Oca 2018) | 9 ay (Nis 2013) |
-| Medyan F/K (kârlı şirketler, panel) | 12,3 (Eki 26) | 7,7 | 14,3 |
-| Medyan FD/FAVÖK (Fintables, finans dışı) | 7,4 | 6,6 | — |
-| Medyan PD/DD (panel) | 0,86 (Eki 26; Fintables 3 Ara: 0,75) | 1,28 | 1,25 |
-| Değer ağırlıklı 12 aylık temettü verimi | %2,1 (Eki 26) | %4,6 | %3,9 |
-| 3 aylık mevduat faizi | ~%43 | %23 | %9 |
-
-Notlar:
-- PD/DD bugün 2009'dan beri en düşük seviyede, ama TMS 29 (enflasyon muhasebesi) özkaynakları büyüttüğü için 2023 öncesiyle doğrudan karşılaştırılamaz.
-- 36 aylık USD zirvesinden %30'u aşan uzun epizotlar: 2008/08–2009/11 (16 ay), 2015/02–2017/04 (27 ay), **2018/05–2021/03 (35 ay)**, 2026/10'dan bu yana devam eden epizot.
-- Bugün USD bazındaki düşüş ve FD/FAVÖK açısından 2018'e benziyor. **Temettü verimi açısından benzemiyor:** başlangıçtaki temettü yastığı 2018'e göre çok daha ince (verim/mevduat oranı 0,05; 2018'de 0,20).
+Bu bölümün güncel piyasa göstergeleri ticari bir sağlayıcının verisine dayandığı için 19 Aralık 2026'da kaldırıldı. Hesaplama kodu `analiz/snapshot.py` dosyasında duruyor; girdi serisini kendiniz üretmeniz gerekir.
 
 ## Yöntem
 **Girişler**

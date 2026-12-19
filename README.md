@@ -45,7 +45,7 @@ Kısaca:
 - Toplam getiride temettü stratejisi piyasayı her zaman yenmedi: 2018 A portföyü piyasanın gerisinde kaldı. Temettünün değeri, fiyat kötü gittiğinde bile geri gelen nakitte.
 - Giriş ayını kaydırınca da (2018 için Ağustos 2018–Mayıs 2019 arasındaki her ay sonu) 5 yıllık sonuçlar benzer: A'da medyan %34 (aralık %27–41), B'de %54 (%39–67).
 
-Ayrıntılı sonuçlar [`sonuc/`](sonuc/) klasöründe, yöntem [`docs/YONTEM.md`](docs/YONTEM.md) dosyasında.
+Toplu sonuç tabloları [`sonuc/`](sonuc/) klasöründe, yöntem [`docs/YONTEM.md`](docs/YONTEM.md) dosyasında.
 
 ## Bilinen sınırlamalar
 
@@ -64,7 +64,7 @@ Bağımsız bir kod denetiminin bulguları ve hangilerinin uygulandığı [`docs
 | Yol | İçerik |
 |---|---|
 | [`analiz/`](analiz/) | Bütün kod |
-| [`sonuc/`](sonuc/) | Toplu sonuçlar: `ozet.json`, kademeli girişler, portföylerin nakit akışları, aylık seriler, `web/` altında okunaklı tablolar |
+| [`sonuc/`](sonuc/) | Yalnızca toplu sonuçlar: kademeli girişler, ufuk ve yıllık özet tabloları (`web/` altında okunaklı hâlleri) |
 | [`docs/YONTEM.md`](docs/YONTEM.md) | Önerme, tarama kriterleri, nakit akışı motoru, ölçümler, hipotezler |
 | [`docs/VERI.md`](docs/VERI.md) | Gereken veri dosyaları ve kaynakları |
 | [`docs/DENETIM.md`](docs/DENETIM.md) | Bağımsız denetim notu ve uygulanan düzeltmeler |
@@ -84,9 +84,28 @@ Bağımsız bir kod denetiminin bulguları ve hangilerinin uygulandığı [`docs
 | `today.py`, `parse_fin.py` | Güncel finansallarla aynı taramayı çalıştırma (veri dosyalarını siz sağlarsınız) |
 | `elle_secim.py`, `secim_ekrani.py` | Kendi seçtiğiniz hisselerle aynı testi çalıştırma |
 
+## Veri ve lisans
+
+Bu depoda veri ve veriden türetilmiş hisse bazında dosya **yok**. Çalışmanın bir kısmı ticari bir veri sağlayıcının verisiyle yapıldı. Sağlayıcının sözleşmesi veriyi kişisel kullanımla sınırladığı için 19 Aralık 2026'da şu dosyalar depodan kaldırıldı: portföylerin hisse bazında nakit akışları (`cf_*.csv`), aylık portföy serileri (`seri_*.csv`, `web/aylik.csv`), giriş tablosu ve hisse çarpanları (`ozet.json`, `web/portfoyler.csv`) ve güncel piyasa göstergeleri (`web/bugun.csv`). Kalan dosyalar portföy düzeyinde toplu sonuçlardır.
+
+**Kamu kaynaklarından yeniden üretim.** Fiyatlar Borsa İstanbul günlük bültenlerinden, finansallar KAP bildirimlerinden [bistpanel](https://github.com/onuryuksel17/bistpanel) ile kendiniz üretilebilir:
+
+```python
+from bistpanel import bulletin, panel
+from bistpanel.kap import archive, items
+
+bulletin.download("2013-01-01", "2026-10-31", "data/thb")      # günlük bültenler, kottan çıkanlar dahil
+prices, _ = bulletin.parse_dir("data/thb", equities_only=True)
+html, _ = archive.parse_folder("data/kap", kind="html")           # KAP'tan indirdiğiniz 2016+ bildirimler
+legacy, _ = archive.parse_folder("data/kap", kind="legacy")       # 2009–2016 MT_<KOD>.xls dosyaları
+q = panel.quarterly_panel(pd.concat([items.from_legacy(legacy), items.from_html(html)]))
+```
+
+Bu çalışmanın 2016 öncesi finansalları ve 2022'ye kadarki fiyatları zaten bu kamu kaynaklarından geliyordu. Ticari kaynaktan gelen kısımlar şunlar: 2016 sonrası nakit, amortisman ve holding finansalları, 2023 sonrası fiyatlar ve sermaye olayları. Bu kısımların bistpanel ile yeniden üretimi [#1](https://github.com/onuryuksel17/bist-temettu-testi/issues/1) numaralı issue'da takip ediliyor. Sermaye olayları ve temettüler için bistpanel 0.4 doğrulanmış tarih ister (`actions.DividendEvent`, `actions.CapitalEvent`). KAP duyurularından bu takvimi çıkarmak açık bir iştir.
+
 ## Çalıştırma
 
-**Veri bu depoda yok.** Kullanılan veri setlerinin bir kısmı ticari kaynaklardan (Fintables, İş Yatırım) geldiği için paylaşılamıyor. Gereken dosyalar ve biçimleri [`docs/VERI.md`](docs/VERI.md) dosyasında. Borsa İstanbul bültenleri ve KAP mali tabloları için [bistpanel](https://github.com/onuryuksel17/bistpanel) kullanılabilir.
+Gereken dosyalar ve biçimleri [`docs/VERI.md`](docs/VERI.md) dosyasında.
 
 Veri `data/` ve `work/` altına konduktan sonra, deponun kökünden sırasıyla:
 
@@ -112,4 +131,4 @@ Bu çalışma araştırma amaçlıdır; **yatırım tavsiyesi değildir.** Geçm
 
 ## Lisans
 
-Kod ve sonuçlar [MIT](LICENSE) lisanslıdır.
+Kod ve depodaki toplu sonuç tabloları [MIT](LICENSE) lisanslıdır. Bu lisans, çalışmada kullanılan üçüncü taraf verileri üzerinde hak vermez.

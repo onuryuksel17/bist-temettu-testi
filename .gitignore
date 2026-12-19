@@ -11,3 +11,11 @@ sonuc/eski_v1/
 __pycache__/
 *.pyc
 .venv/
+# ticari kaynaktan turetilmis, yayimlanmayacak ciktilar (19.12.2026)
+sonuc/cf_*.csv
+sonuc/seri_*.csv
+sonuc/ozet.json
+sonuc/web/portfoyler.csv
+sonuc/web/bugun.csv
+sonuc/web/aylik.csv
+analiz/snapshot_monthly.csv
