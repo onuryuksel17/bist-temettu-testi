@@ -43,7 +43,7 @@ Kısaca:
 
 - Temettüler 5 yılda ana paranın reel olarak **yaklaşık üçte biri ile üçte ikisi** arasını geri getirdi. Bu kısım, fiyat ne olursa olsun "kesinleşmiş" getiridir.
 - Toplam getiride temettü stratejisi piyasayı her zaman yenmedi: 2018 A portföyü piyasanın gerisinde kaldı. Temettünün değeri, fiyat kötü gittiğinde bile geri gelen nakitte.
-- Giriş ayını kaydırınca da (2018 için Ağustos 2018–Mayıs 2019 arasındaki her ay sonu) 5 yıllık sonuçlar benzer: A'da medyan %34 (aralık %27–41), B'de %54 (%39–67).
+- Giriş ayını kaydırınca da (2018 için Ağustos 2018–Mayıs 2019 arasındaki her ay sonu) 5 yıllık sonuçlar benzer: A'da medyan %34 (aralık %27–41), B'de medyan %54 (10 girişte %39–67; tek başına Aralık 2018 girişi %65).
 
 Toplu sonuç tabloları [`sonuc/`](sonuc/) klasöründe, yöntem [`docs/YONTEM.md`](docs/YONTEM.md) dosyasında.
 
