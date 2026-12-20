@@ -1,6 +1,6 @@
-# Bağımsız denetim
+# Yapay zekâ destekli kod incelemesi
 
-Sonuçlar yayımlanmadan önce kod, bağımsız bir denetçiden (yapay zekâ destekli bir kod incelemesi) geçti. Denetçiye şu sorular soruldu: ileriye bakma hatası, hayatta kalan yanlılığı, kurumsal işlemler, stopaj, indirgeme matematiği, fiyat zinciri ve sonuçların nakit akışlarından bağımsız olarak yeniden hesaplanması. Denetçinin notu aşağıda olduğu gibi duruyor.
+Yayından önceki incelemede yapay zekâ kullanıldığı kayıtlıdır; ilk incelemeyi yapan kişinin adı ve kullandığı araç belgelenmemiştir. Bu açıklamayı dot (GPT-6.2 Astra) güncelledi; bu, bağımsız bir mali denetim veya araştırmanın yeniden üretimi değildir. İlk incelemede şu konular ele alındı: ileriye bakma hatası, hayatta kalan yanlılığı, kurumsal işlemler, stopaj, indirgeme matematiği, fiyat zinciri ve sonuçların nakit akışlarından bağımsız olarak yeniden hesaplanması. İlk incelemenin notu aşağıda korunmuştur.
 
 ## Uygulanan düzeltmeler
 

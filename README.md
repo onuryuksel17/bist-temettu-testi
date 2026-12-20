@@ -57,7 +57,7 @@ Sonuçları yorumlamadan önce okuyun:
 - **Hesapta olmayanlar:** hisse geri alımları ve mevduat stopajı.
 - **Son veri:** Ekim 2026 sonu.
 
-Bağımsız bir kod denetiminin bulguları ve hangilerinin uygulandığı [`docs/DENETIM.md`](docs/DENETIM.md) dosyasında.
+Yapay zekâ destekli kod incelemesinin bulguları ve hangilerinin uygulandığı [`docs/DENETIM.md`](docs/DENETIM.md) dosyasında.
 
 ## Depoda ne var
 
@@ -67,7 +67,7 @@ Bağımsız bir kod denetiminin bulguları ve hangilerinin uygulandığı [`docs
 | [`sonuc/`](sonuc/) | Yalnızca toplu sonuçlar: kademeli girişler, ufuk ve yıllık özet tabloları (`web/` altında okunaklı hâlleri) |
 | [`docs/YONTEM.md`](docs/YONTEM.md) | Önerme, tarama kriterleri, nakit akışı motoru, ölçümler, hipotezler |
 | [`docs/VERI.md`](docs/VERI.md) | Gereken veri dosyaları ve kaynakları |
-| [`docs/DENETIM.md`](docs/DENETIM.md) | Bağımsız denetim notu ve uygulanan düzeltmeler |
+| [`docs/DENETIM.md`](docs/DENETIM.md) | Yapay zekâ destekli kod incelemesi ve uygulanan düzeltmeler |
 
 ### Kodların görevi
 
