@@ -84,7 +84,7 @@ Not: 2. yöntemin T anındaki değeri mevduat zinciriyle bugüne indirgenince 3a
     - 2014: A %80, B %91, C %19
     - 5 yılda: 2018 A %41, B %65; 2014 A %36, B %31
   - Kademeli girişlerde 5 yıllık medyan (2018: 2018/08–2019/05 ay sonları; 2014: 2013/08–2014/03 ve 2015/09):
-    - 2018: A %34 (aralık 27–41), B %54 (39–67)
+    - 2018: A %34 (aralık 27–41), B %54 (10 girişte %39–67; Aralık 2018 girişinde %65)
     - 2014: A %31 (26–36), B %26 (18–31)
   - Çarpan sabit kalsaydı 7. yılda: 2018 A %60, bunun 45 puanı temettü; B %166.
   - Bugüne kadar toplam reel getiri (yeniden yatırımlı):

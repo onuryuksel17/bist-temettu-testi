@@ -6,7 +6,7 @@ Yayından önceki incelemede yapay zekâ kullanıldığı kayıtlıdır; ilk inc
 
 - **1:** Aynı gün bedelli + bedelsiz artık toplanıyor. Geri alınan payların itfası, dışarıdaki yatırımcının pay adedini düşürmüyor.
 - **2:** 2023 sonrası türetilmiş fiyatlar Ekim 2026 kapanışına sabitlendi.
-- **3:** Birleşmelerde resmi pay değişim oranları kullanılıyor.
+- **3:** Motor, yedi eski kod için `MERGE_RATIO_OFFICIAL` tablosunda resmî pay değişim oranı olarak kayıtlı değerleri kullanıyor. KILER → CRFSA ve DYHOL → DOHOL yalnızca devralan eşlemesi. Eşleme var ama tabloda oran yoksa hedefin son işlem günü kapanışı, devralanın o günkü veya daha önceki son kapanışına bölünüyor. Bu fiyat oranı resmî değişim oranı değil.
 - **4:** Mevduat hesabında gün kesri düzeltildi. Mevduat kovası ile mevduatla indirgeme artık birebir aynı (oran 1,0000).
 - **6.1:** Giriş tarihindeki yayın tarihi (PIT) kontrolü düzeltildi.
 
